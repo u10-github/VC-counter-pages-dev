@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T01:00:00+09:00",
+  "generated_at": "2026-12-29T01:00:00+09:00",
   "timezone": "Asia/Tokyo",
   "policy": {
     "recent_daily_days": 7,
@@ -39,12 +39,6 @@
     },
     {
       "bucket_type": "week",
-      "start_date": "2026-11-23",
-      "end_date": "2026-11-29",
-      "items": []
-    },
-    {
-      "bucket_type": "week",
       "start_date": "2026-11-30",
       "end_date": "2026-12-06",
       "items": []
@@ -65,12 +59,6 @@
       "bucket_type": "week",
       "start_date": "2026-12-21",
       "end_date": "2026-12-27",
-      "items": []
-    },
-    {
-      "bucket_type": "day",
-      "start_date": "2026-12-22",
-      "end_date": "2026-12-22",
       "items": []
     },
     {
@@ -107,6 +95,12 @@
       "bucket_type": "day",
       "start_date": "2026-12-28",
       "end_date": "2026-12-28",
+      "items": []
+    },
+    {
+      "bucket_type": "day",
+      "start_date": "2026-12-29",
+      "end_date": "2026-12-29",
       "items": []
     }
   ]
